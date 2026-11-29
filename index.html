@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body id="top">
 
@@ -34,6 +34,7 @@
     <nav class="site-nav" aria-label="Primary navigation">
       <a href="#lab-block">Labs</a>
       <a href="#theory-block">Theory</a>
+      <a href="#assignment-block">Assignments</a>
       <a href="#pbl">PBL</a>
       <a href="report.html">Reports</a>
     </nav>
@@ -98,6 +99,7 @@
         <a href="report.html#lab-8"><span>08</span> Auth</a>
         <a href="report.html#lab-9"><span>09</span> Viva</a>
         <a href="#theory-block"><span>TH</span> Theory Units 1–4</a>
+        <a href="#assignment-block"><span>AS</span> Assignments</a>
         <a href="#pbl"><span>PB</span> PBL Activity</a>
       </nav>
 
@@ -111,7 +113,10 @@
             Lab Practicals <span class="tab-count" id="count-lab">09</span>
           </button>
           <button class="filter-tab" data-category="THEORY" role="tab" aria-selected="false">
-            Theory Work <span class="tab-count" id="count-theory">11</span>
+            Theory Work <span class="tab-count" id="count-theory">09</span>
+          </button>
+          <button class="filter-tab" data-category="ASSIGNMENT" role="tab" aria-selected="false">
+            Assignments <span class="tab-count" id="count-assignment">02</span>
           </button>
           <button class="filter-tab" data-category="PBL" role="tab" aria-selected="false">
             PBL <span class="tab-count" id="count-pbl">01</span>
@@ -158,10 +163,22 @@
       <div class="track-section" id="theory-block">
         <div class="track-section__head">
           <span class="track-section__kicker track-section__kicker--theory">Track 02 · Theory (CSFS3008P)</span>
-          <h2 class="track-section__title">Theory Classes &amp; Unit Assignments</h2>
-          <p class="track-section__desc">Lecture implementations and assignments (01–11) organized across Units 1–4 in <code>BACKEND/TheoryClass/</code>.</p>
+          <h2 class="track-section__title">Theory Classes</h2>
+          <p class="track-section__desc">Classroom lecture implementations (01–09) organized across Units 1–4 in <code>BACKEND/TheoryClass/</code>.</p>
         </div>
         <div class="experiments-container" id="theory-list" role="feed" aria-busy="true">
+          <!-- Injected by script.js -->
+        </div>
+      </div>
+
+      <!-- Track 3: Assignments -->
+      <div class="track-section" id="assignment-block">
+        <div class="track-section__head">
+          <span class="track-section__kicker track-section__kicker--assignment">Track 03 · Assignments</span>
+          <h2 class="track-section__title">Theory Assignments</h2>
+          <p class="track-section__desc">Unit 1 &amp; Unit 2 standalone assignments (01–02): Client-side LocalStorage and PostgreSQL JSONB.</p>
+        </div>
+        <div class="experiments-container" id="assignment-list" role="feed" aria-busy="true">
           <!-- Injected by script.js -->
         </div>
       </div>
@@ -254,8 +271,8 @@
     </div>
   </footer>
 
-  <script src="data/experiments.js?v=12"></script>
-  <script src="script.js?v=12"></script>
+  <script src="data/experiments.js?v=13"></script>
+  <script src="script.js?v=13"></script>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>

@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "lab-7": "reports/lab-7.md",
     "lab-8": "reports/lab-8.md",
     "lab-9": "reports/lab-9.md",
-    "theory-8": "reports/theory-8.md",
+    "theory-7": "reports/theory-8.md",
     "pbl-1": "reports/pbl-1.md"
   };
 

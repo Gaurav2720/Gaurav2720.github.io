@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body id="top" class="report-page">
 
@@ -32,7 +32,9 @@
     </a>
 
     <nav class="site-nav" aria-label="Primary navigation">
-      <a href="index.html#labs">Labs &amp; Theory</a>
+      <a href="index.html#lab-block">Labs</a>
+      <a href="index.html#theory-block">Theory</a>
+      <a href="index.html#assignment-block">Assignments</a>
       <a href="index.html#pbl">PBL</a>
       <a href="report.html" aria-current="page">Reports</a>
     </nav>
@@ -92,24 +94,30 @@
           </div>
 
           <div class="report-toc__group">
-            <h3 class="report-toc__group-title">Track 02 — Theory Units 1–4 &amp; Assignments (01—11)</h3>
+            <h3 class="report-toc__group-title">Track 02 — Theory Classes (01—09)</h3>
             <div class="report-toc__grid">
               <a href="#theory-1"><span>01</span> Unit 1 · Express Views</a>
               <a href="#theory-2"><span>02</span> Unit 1 · HTTP &amp; Postman</a>
               <a href="#theory-3"><span>03</span> Unit 1 · Cookie Security</a>
-              <a href="#theory-4"><span>04</span> Unit 1 · LocalStorage App</a>
-              <a href="#theory-5"><span>05</span> Unit 2 · SQLAlchemy ORM</a>
-              <a href="#theory-6"><span>06</span> Unit 2 · FastAPI Setup</a>
-              <a href="#theory-7"><span>07</span> Unit 2 · FastAPI CRUD</a>
-              <a href="#theory-8"><span>08</span> Unit 2 · Relational Modeling</a>
-              <a href="#theory-9"><span>09</span> Unit 2 · PostgreSQL JSONB</a>
-              <a href="#theory-10"><span>10</span> Unit 3 · Django API &amp; Cache</a>
-              <a href="#theory-11"><span>11</span> Unit 4 · Docker &amp; CI/CD</a>
+              <a href="#theory-4"><span>04</span> Unit 2 · SQLAlchemy ORM</a>
+              <a href="#theory-5"><span>05</span> Unit 2 · FastAPI Setup</a>
+              <a href="#theory-6"><span>06</span> Unit 2 · FastAPI CRUD</a>
+              <a href="#theory-7"><span>07</span> Unit 2 · Relational Modeling</a>
+              <a href="#theory-8"><span>08</span> Unit 3 · Django API &amp; Cache</a>
+              <a href="#theory-9"><span>09</span> Unit 4 · Docker &amp; CI/CD</a>
             </div>
           </div>
 
           <div class="report-toc__group">
-            <h3 class="report-toc__group-title">Track 03 — PBL Activity (01)</h3>
+            <h3 class="report-toc__group-title">Track 03 — Theory Assignments (01—02)</h3>
+            <div class="report-toc__grid">
+              <a href="#assignment-1"><span>01</span> Assignment 1 · LocalStorage App</a>
+              <a href="#assignment-2"><span>02</span> Assignment 2 · PostgreSQL JSONB</a>
+            </div>
+          </div>
+
+          <div class="report-toc__group">
+            <h3 class="report-toc__group-title">Track 04 — PBL Activity (01)</h3>
             <div class="report-toc__grid">
               <a href="#pbl-1"><span>01</span> FastAPI Docker &amp; GitHub Actions</a>
             </div>
@@ -411,8 +419,8 @@
       <!-- ============ TRACK 02: THEORY UNITS 1-4 ============ -->
       <div class="report-divider" id="track-theory">
         <span class="report-divider__kicker">Track 02</span>
-        <h2 class="report-divider__title">Theory Classes &amp; Unit Assignments <small>(01—11)</small></h2>
-        <p class="report-divider__desc">Organized according to Units 1–4 of CSFS3008P: server-side programming, FastAPI, SQLAlchemy ORM, PostgreSQL JSONB, Django caching, and Docker CI/CD.</p>
+        <h2 class="report-divider__title">Theory Classes <small>(01—09)</small></h2>
+        <p class="report-divider__desc">Organized according to Units 1–4 of CSFS3008P: server-side programming, FastAPI, SQLAlchemy ORM, Django caching, and Docker CI/CD.</p>
       </div>
 
       <!-- ============ THEORY 01 ============ -->
@@ -508,36 +516,6 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">04</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 1 · Assignment 1</span>
-          <code class="report-entry__folder">BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App</code>
-        </div>
-        <div class="report-entry__body">
-          <h2>LocalStorage Notes App (Client-Side Storage)</h2>
-          <div class="report-entry__aim">
-            <strong>Aim</strong>
-            To implement persistent client-side note management using the browser Web Storage API.
-          </div>
-          <p>
-            Theory Assignment 1 demonstrating browser <code>localStorage</code> persistence,
-            serialization via <code>JSON.stringify</code> and <code>JSON.parse</code>, and
-            interactive note creation and deletion without a backend server.
-          </p>
-          <div class="report-entry__tags">
-            <span class="tag">Web Storage</span><span class="tag">localStorage</span>
-            <span class="tag">JavaScript</span><span class="tag">Unit 1</span>
-          </div>
-          <div class="report-entry__actions">
-            <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">Theory Assignment 1 · code only</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- ============ THEORY 05 ============ -->
-      <article class="report-entry" id="theory-5">
-        <div class="report-entry__meta">
-          <span class="report-entry__num">05</span>
-          <span class="report-entry__track report-entry__track--theory">Theory Work</span>
           <span class="report-entry__badge">Unit 2 · ORM</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/ORM</code>
         </div>
@@ -562,11 +540,11 @@
         </div>
       </article>
 
-      <!-- ============ THEORY 06 ============ -->
-      <article class="report-entry" id="theory-6">
+      <!-- ============ THEORY 05 ============ -->
+      <article class="report-entry" id="theory-5">
         <span id="fastapi-1"></span>
         <div class="report-entry__meta">
-          <span class="report-entry__num">06</span>
+          <span class="report-entry__num">05</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
           <span class="report-entry__badge">Unit 2 · Class 3</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/class3</code>
@@ -593,11 +571,11 @@
         </div>
       </article>
 
-      <!-- ============ THEORY 07 ============ -->
-      <article class="report-entry" id="theory-7">
+      <!-- ============ THEORY 06 ============ -->
+      <article class="report-entry" id="theory-6">
         <span id="fastapi-2"></span>
         <div class="report-entry__meta">
-          <span class="report-entry__num">07</span>
+          <span class="report-entry__num">06</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
           <span class="report-entry__badge">Unit 2 · Class 4</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/class4</code>
@@ -624,11 +602,11 @@
         </div>
       </article>
 
-      <!-- ============ THEORY 08 ============ -->
-      <article class="report-entry" id="theory-8">
+      <!-- ============ THEORY 07 ============ -->
+      <article class="report-entry" id="theory-7">
         <span id="fastapi-3"></span>
         <div class="report-entry__meta">
-          <span class="report-entry__num">08</span>
+          <span class="report-entry__num">07</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
           <span class="report-entry__badge">Unit 2 · Class 15</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/Class15</code>
@@ -650,45 +628,15 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/Class15" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <a class="btn btn--solid" href="report-view.html?id=theory-8">Open report.md <span aria-hidden="true">&#8594;</span></a>
+            <a class="btn btn--solid" href="report-view.html?id=theory-7">Open report.md <span aria-hidden="true">&#8594;</span></a>
           </div>
         </div>
       </article>
 
-      <!-- ============ THEORY 09 ============ -->
-      <article class="report-entry" id="theory-9">
+      <!-- ============ THEORY 08 ============ -->
+      <article class="report-entry" id="theory-8">
         <div class="report-entry__meta">
-          <span class="report-entry__num">09</span>
-          <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 2 · Assignment 2</span>
-          <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB</code>
-        </div>
-        <div class="report-entry__body">
-          <h2>PostgreSQL JSONB &amp; GIN Indexing Explorer</h2>
-          <div class="report-entry__aim">
-            <strong>Aim</strong>
-            To explore semi-structured data storage in PostgreSQL using JSONB columns, containment operators, and GIN indexes.
-          </div>
-          <p>
-            Theory Assignment 2 building a Node.js PostgreSQL JSONB explorer demonstrating
-            <code>@&gt;</code> containment queries, path extraction, and Generalized Inverted Index
-            (GIN) performance optimization.
-          </p>
-          <div class="report-entry__tags">
-            <span class="tag">PostgreSQL</span><span class="tag">JSONB</span>
-            <span class="tag">GIN Index</span><span class="tag">Unit 2</span>
-          </div>
-          <div class="report-entry__actions">
-            <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">Theory Assignment 2 · code only</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- ============ THEORY 10 ============ -->
-      <article class="report-entry" id="theory-10">
-        <div class="report-entry__meta">
-          <span class="report-entry__num">10</span>
+          <span class="report-entry__num">08</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
           <span class="report-entry__badge">Unit 3 · Django</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit3/dJango</code>
@@ -717,10 +665,10 @@
         </div>
       </article>
 
-      <!-- ============ THEORY 11 ============ -->
-      <article class="report-entry" id="theory-11">
+      <!-- ============ THEORY 09 ============ -->
+      <article class="report-entry" id="theory-9">
         <div class="report-entry__meta">
-          <span class="report-entry__num">11</span>
+          <span class="report-entry__num">09</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
           <span class="report-entry__badge">Unit 4 · Docker</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit4/class_docker</code>
@@ -747,9 +695,76 @@
         </div>
       </article>
 
-      <!-- ============ TRACK 03: PBL ACTIVITY ============ -->
-      <div class="report-divider" id="track-pbl">
+      <!-- ============ TRACK 03: THEORY ASSIGNMENTS ============ -->
+      <div class="report-divider" id="track-assignments">
         <span class="report-divider__kicker">Track 03</span>
+        <h2 class="report-divider__title">Theory Assignments <small>(01—02)</small></h2>
+        <p class="report-divider__desc">Standalone Unit 1 &amp; Unit 2 assignments: client-side Web Storage and PostgreSQL JSONB with GIN indexing.</p>
+      </div>
+
+      <!-- ============ ASSIGNMENT 01 ============ -->
+      <article class="report-entry" id="assignment-1">
+        <div class="report-entry__meta">
+          <span class="report-entry__num">01</span>
+          <span class="report-entry__track report-entry__track--assignment">Assignment</span>
+          <span class="report-entry__badge">Assignment 1 · Unit 1</span>
+          <code class="report-entry__folder">BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App</code>
+        </div>
+        <div class="report-entry__body">
+          <h2>LocalStorage Notes App (Client-Side Storage)</h2>
+          <div class="report-entry__aim">
+            <strong>Aim</strong>
+            To implement persistent client-side note management using the browser Web Storage API.
+          </div>
+          <p>
+            Theory Assignment 1 demonstrating browser <code>localStorage</code> persistence,
+            serialization via <code>JSON.stringify</code> and <code>JSON.parse</code>, and
+            interactive note creation and deletion without a backend server.
+          </p>
+          <div class="report-entry__tags">
+            <span class="tag">Web Storage</span><span class="tag">localStorage</span>
+            <span class="tag">JavaScript</span><span class="tag">Assignment 1</span>
+          </div>
+          <div class="report-entry__actions">
+            <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
+            <span class="report-entry__note">Assignment 1 · code only</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ ASSIGNMENT 02 ============ -->
+      <article class="report-entry" id="assignment-2">
+        <div class="report-entry__meta">
+          <span class="report-entry__num">02</span>
+          <span class="report-entry__track report-entry__track--assignment">Assignment</span>
+          <span class="report-entry__badge">Assignment 2 · Unit 2</span>
+          <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB</code>
+        </div>
+        <div class="report-entry__body">
+          <h2>PostgreSQL JSONB &amp; GIN Indexing Explorer</h2>
+          <div class="report-entry__aim">
+            <strong>Aim</strong>
+            To explore semi-structured data storage in PostgreSQL using JSONB columns, containment operators, and GIN indexes.
+          </div>
+          <p>
+            Theory Assignment 2 building a Node.js PostgreSQL JSONB explorer demonstrating
+            <code>@&gt;</code> containment queries, path extraction, and Generalized Inverted Index
+            (GIN) performance optimization.
+          </p>
+          <div class="report-entry__tags">
+            <span class="tag">PostgreSQL</span><span class="tag">JSONB</span>
+            <span class="tag">GIN Index</span><span class="tag">Assignment 2</span>
+          </div>
+          <div class="report-entry__actions">
+            <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
+            <span class="report-entry__note">Assignment 2 · code only</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ TRACK 04: PBL ACTIVITY ============ -->
+      <div class="report-divider" id="track-pbl">
+        <span class="report-divider__kicker">Track 04</span>
         <h2 class="report-divider__title">PBL — Project-Based Learning <small>(01)</small></h2>
         <p class="report-divider__desc">Independent Project-Based Learning (SAP ID: 590012457) hosted in <code>PBl_activity_590012457</code>: containerized FastAPI service with automated Docker Hub CI/CD.</p>
       </div>

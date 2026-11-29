@@ -6,20 +6,18 @@
  *   - https://github.com/Gaurav2720/Gaurav2720.github.io (Portfolio site)
  *
  * Each track is numbered independently (starting at 01):
- *   track        -> "LAB" | "THEORY" | "PBL"
+ *   track        -> "LAB" | "THEORY" | "ASSIGNMENT" | "PBL"
  *   num          -> per-track display number (1..N)
  *   link         -> code folder in the respective repository
  *   report       -> on-site report section (report.html#...)
- *   sourceReport -> the original report.md / README.md on GitHub (null if none)
+ *   sourceReport -> on-site markdown viewer (report-view.html?id=...) or null
  */
 
 const REPO_BACKEND = "https://github.com/Gaurav2720/Backend-Main-JS-Python-";
 const REPO_PBL = "https://github.com/Gaurav2720/PBl_activity_590012457";
 
 const TREE_BACKEND = REPO_BACKEND + "/tree/master/";
-const BLOB_BACKEND = REPO_BACKEND + "/blob/master/";
 const TREE_PBL = REPO_PBL + "/tree/main/";
-const BLOB_PBL = REPO_PBL + "/blob/main/";
 
 const EXPERIMENTS_DATA = [
   // =========================================================================
@@ -137,7 +135,7 @@ const EXPERIMENTS_DATA = [
     track: "LAB",
     trackLabel: "Lab Practical",
     category: "NODE",
-    categoryLabel: "Assignment",
+    categoryLabel: "Lab Assignment",
     subCategory: "BACKEND/lab/Assignment/loginpage",
     description: "Session-based login, protected routes, and a persistent todo manager.",
     link: TREE_BACKEND + "BACKEND/lab/Assignment/loginpage",
@@ -162,7 +160,7 @@ const EXPERIMENTS_DATA = [
   },
 
   // =========================================================================
-  // 2. THEORY WORK & UNIT ASSIGNMENTS (BACKEND/TheoryClass/Unit1–Unit4) — 01 to 11
+  // 2. THEORY WORK (BACKEND/TheoryClass/Unit1–Unit4) — 01 to 09
   // =========================================================================
   {
     id: "theory-1",
@@ -212,21 +210,6 @@ const EXPERIMENTS_DATA = [
   {
     id: "theory-4",
     num: 4,
-    title: "LocalStorage Notes App (Client-Side Storage)",
-    track: "THEORY",
-    trackLabel: "Theory Work",
-    category: "FRONTEND",
-    categoryLabel: "Unit 1 · Assignment 1",
-    subCategory: "BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App",
-    description: "Theory Assignment 1: Persistent browser notes using Web Storage API, JSON.stringify, and JSON.parse.",
-    link: TREE_BACKEND + "BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App",
-    report: "report.html#theory-4",
-    sourceReport: null,
-    tags: ["Web Storage", "localStorage", "JavaScript", "Unit 1"]
-  },
-  {
-    id: "theory-5",
-    num: 5,
     title: "SQLAlchemy 2.x ORM & Declarative Relationships",
     track: "THEORY",
     trackLabel: "Theory Work",
@@ -235,13 +218,13 @@ const EXPERIMENTS_DATA = [
     subCategory: "BACKEND/TheoryClass/Unit2/ORM",
     description: "SQLAlchemy 2.x declarative models, relational mappings, and SQLite persistence (students.db).",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/ORM",
-    report: "report.html#theory-5",
+    report: "report.html#theory-4",
     sourceReport: null,
     tags: ["ORM", "SQLAlchemy", "SQLite", "Unit 2"]
   },
   {
-    id: "theory-6",
-    num: 6,
+    id: "theory-5",
+    num: 5,
     title: "Python FastAPI Initialization & ASGI Lifecycle",
     track: "THEORY",
     trackLabel: "Theory Work",
@@ -250,13 +233,13 @@ const EXPERIMENTS_DATA = [
     subCategory: "BACKEND/TheoryClass/Unit2/class3",
     description: "FastAPI fundamentals, ASGI server lifecycle with Uvicorn, and interactive OpenAPI documentation.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/class3",
-    report: "report.html#theory-6",
+    report: "report.html#theory-5",
     sourceReport: null,
     tags: ["FastAPI", "ASGI", "Uvicorn", "Unit 2"]
   },
   {
-    id: "theory-7",
-    num: 7,
+    id: "theory-6",
+    num: 6,
     title: "FastAPI RESTful CRUD API with Pydantic Validation",
     track: "THEORY",
     trackLabel: "Theory Work",
@@ -265,13 +248,13 @@ const EXPERIMENTS_DATA = [
     subCategory: "BACKEND/TheoryClass/Unit2/class4",
     description: "RESTful CRUD routes in FastAPI with Pydantic BaseModel schemas and automatic validation.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/class4",
-    report: "report.html#theory-7",
+    report: "report.html#theory-6",
     sourceReport: null,
     tags: ["FastAPI", "Pydantic", "REST API", "Unit 2"]
   },
   {
-    id: "theory-8",
-    num: 8,
+    id: "theory-7",
+    num: 7,
     title: "Relational Data Modeling & Dual-Runtime Scripts",
     track: "THEORY",
     trackLabel: "Theory Work",
@@ -280,28 +263,13 @@ const EXPERIMENTS_DATA = [
     subCategory: "BACKEND/TheoryClass/Unit2/Class15",
     description: "Relational schema modeling with SQLAlchemy (student_management.py) and Node.js Blog App.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/Class15",
-    report: "report.html#theory-8",
-    sourceReport: "report-view.html?id=theory-8",
+    report: "report.html#theory-7",
+    sourceReport: "report-view.html?id=theory-7",
     tags: ["SQLite", "SQLAlchemy", "Node.js", "Unit 2"]
   },
   {
-    id: "theory-9",
-    num: 9,
-    title: "PostgreSQL JSONB & GIN Indexing Explorer",
-    track: "THEORY",
-    trackLabel: "Theory Work",
-    category: "NODE",
-    categoryLabel: "Unit 2 · Assignment 2",
-    subCategory: "BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB",
-    description: "Theory Assignment 2: Semi-structured PostgreSQL JSONB queries, containment operators, and GIN indexes.",
-    link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB",
-    report: "report.html#theory-9",
-    sourceReport: null,
-    tags: ["PostgreSQL", "JSONB", "GIN Index", "Unit 2"]
-  },
-  {
-    id: "theory-10",
-    num: 10,
+    id: "theory-8",
+    num: 8,
     title: "Django Task Manager API, Middleware & Caching",
     track: "THEORY",
     trackLabel: "Theory Work",
@@ -310,13 +278,13 @@ const EXPERIMENTS_DATA = [
     subCategory: "BACKEND/TheoryClass/Unit3/dJango",
     description: "REST endpoints, custom RequestTimingMiddleware, LocMemCache invalidation, and Django unit tests.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit3/dJango",
-    report: "report.html#theory-10",
+    report: "report.html#theory-8",
     sourceReport: null,
     tags: ["Django", "Middleware", "Caching", "Unit 3"]
   },
   {
-    id: "theory-11",
-    num: 11,
+    id: "theory-9",
+    num: 9,
     title: "Multi-Stage FastAPI Docker & CI/CD Specification",
     track: "THEORY",
     trackLabel: "Theory Work",
@@ -325,13 +293,47 @@ const EXPERIMENTS_DATA = [
     subCategory: "BACKEND/TheoryClass/Unit4/class_docker",
     description: "Multi-stage FastAPI Dockerfile, Docker Hub container registry, and GitHub Actions workflow setup.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit4/class_docker",
-    report: "report.html#theory-11",
+    report: "report.html#theory-9",
     sourceReport: null,
     tags: ["Docker", "CI/CD", "DevOps", "Unit 4"]
   },
 
   // =========================================================================
-  // 3. PBL — PROJECT-BASED LEARNING (PBl_activity_590012457) — 01
+  // 3. ASSIGNMENTS (Unit 1 & Unit 2) — 01 to 02
+  // =========================================================================
+  {
+    id: "assignment-1",
+    num: 1,
+    title: "LocalStorage Notes App (Client-Side Storage)",
+    track: "ASSIGNMENT",
+    trackLabel: "Assignment",
+    category: "FRONTEND",
+    categoryLabel: "Assignment 1 · Unit 1",
+    subCategory: "BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App",
+    description: "Persistent browser notes using Web Storage API, JSON.stringify, and JSON.parse.",
+    link: TREE_BACKEND + "BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App",
+    report: "report.html#assignment-1",
+    sourceReport: null,
+    tags: ["Web Storage", "localStorage", "JavaScript", "Assignment 1"]
+  },
+  {
+    id: "assignment-2",
+    num: 2,
+    title: "PostgreSQL JSONB & GIN Indexing Explorer",
+    track: "ASSIGNMENT",
+    trackLabel: "Assignment",
+    category: "NODE",
+    categoryLabel: "Assignment 2 · Unit 2",
+    subCategory: "BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB",
+    description: "Semi-structured PostgreSQL JSONB queries, containment operators, and GIN indexes.",
+    link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB",
+    report: "report.html#assignment-2",
+    sourceReport: null,
+    tags: ["PostgreSQL", "JSONB", "GIN Index", "Assignment 2"]
+  },
+
+  // =========================================================================
+  // 4. PBL — PROJECT-BASED LEARNING (PBl_activity_590012457) — 01
   // =========================================================================
   {
     id: "pbl-1",

@@ -1,6 +1,6 @@
 /**
  * GAURAV BHASKAR — BACKEND ENGINEERING JOURNAL CONTROLLER
- * Lightweight vanilla JS renderer: separate Lab, Theory, and PBL sections with filters and search.
+ * Lightweight vanilla JS renderer: separate Lab, Theory, Assignment, and PBL sections.
  */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -10,8 +10,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const labBlock = document.getElementById("lab-block");
   const theoryBlock = document.getElementById("theory-block");
+  const assignmentBlock = document.getElementById("assignment-block");
   const labContainer = document.getElementById("lab-list");
   const theoryContainer = document.getElementById("theory-list");
+  const assignmentContainer = document.getElementById("assignment-list");
   const searchInput = document.getElementById("search-input");
   const filterTabs = document.querySelectorAll(".filter-tab");
   const emptyState = document.getElementById("empty-state");
@@ -24,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function matchesFilter(item, filter) {
     if (filter === "ALL") return true;
-    if (filter === "LAB" || filter === "THEORY" || filter === "PBL") {
+    if (filter === "LAB" || filter === "THEORY" || filter === "ASSIGNMENT" || filter === "PBL") {
       return (item.track || "LAB") === filter;
     }
     return item.category === filter;
@@ -64,6 +66,9 @@ document.addEventListener("DOMContentLoaded", () => {
   function renderTrackBadge(track) {
     if (track === "THEORY") {
       return `<span class="lab-card__track lab-card__track--theory">Theory Work</span>`;
+    }
+    if (track === "ASSIGNMENT") {
+      return `<span class="lab-card__track lab-card__track--assignment">Assignment</span>`;
     }
     if (track === "PBL") {
       return `<span class="lab-card__track lab-card__track--pbl">PBL Activity</span>`;
@@ -114,9 +119,9 @@ document.addEventListener("DOMContentLoaded", () => {
       .join("");
   }
 
-  // Render separated Lab and Theory sections
+  // Render separated Lab, Theory, and Assignment sections
   function render() {
-    if (!labContainer || !theoryContainer) return;
+    if (!labContainer || !theoryContainer || !assignmentContainer) return;
 
     const filtered = dataset.filter(
       (item) => matchesFilter(item, activeCategory) && matchesSearch(item, searchQuery)
@@ -124,20 +129,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const labItems = filtered.filter((item) => (item.track || "LAB") === "LAB");
     const theoryItems = filtered.filter((item) => item.track === "THEORY");
+    const assignmentItems = filtered.filter((item) => item.track === "ASSIGNMENT");
     const pblItems = filtered.filter((item) => item.track === "PBL");
 
-    // If user explicitly filters to PBL, show PBL card in labContainer or scroll to #pbl
     const showLab = labItems.length > 0;
     const showTheory = theoryItems.length > 0;
+    const showAssignment = assignmentItems.length > 0;
     const showPblInGrid = activeCategory === "PBL" && pblItems.length > 0;
 
     if (labBlock) labBlock.hidden = !showLab && !showPblInGrid;
     if (theoryBlock) theoryBlock.hidden = !showTheory;
+    if (assignmentBlock) assignmentBlock.hidden = !showAssignment;
 
     if (showPblInGrid) {
       labContainer.innerHTML = renderCards(pblItems);
       const labHeading = labBlock ? labBlock.querySelector(".track-section__title") : null;
-      if (labHeading) labHeading.dataset.original = labHeading.textContent;
+      if (labHeading && !labHeading.dataset.original) {
+        labHeading.dataset.original = labHeading.textContent;
+      }
       if (labHeading) labHeading.textContent = "PBL — Project-Based Learning";
     } else {
       const labHeading = labBlock ? labBlock.querySelector(".track-section__title") : null;
@@ -148,11 +157,13 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     theoryContainer.innerHTML = renderCards(theoryItems);
+    assignmentContainer.innerHTML = renderCards(assignmentItems);
 
     labContainer.setAttribute("aria-busy", "false");
     theoryContainer.setAttribute("aria-busy", "false");
+    assignmentContainer.setAttribute("aria-busy", "false");
 
-    const totalShown = labItems.length + theoryItems.length + (showPblInGrid ? pblItems.length : 0);
+    const totalShown = labItems.length + theoryItems.length + assignmentItems.length + (showPblInGrid ? pblItems.length : 0);
     if (emptyState) emptyState.hidden = totalShown > 0;
   }
 

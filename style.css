@@ -970,6 +970,12 @@ button {
   border: 1px solid rgba(78, 161, 243, 0.35);
 }
 
+.lab-card__track--assignment {
+  background: rgba(45, 212, 191, 0.14);
+  color: #5eead4;
+  border: 1px solid rgba(45, 212, 191, 0.35);
+}
+
 .lab-card__track--pbl {
   background: rgba(168, 85, 247, 0.16);
   color: #c084fc;
@@ -1087,6 +1093,10 @@ button {
 
 .track-section__kicker--theory {
   color: #70b8ff;
+}
+
+.track-section__kicker--assignment {
+  color: #5eead4;
 }
 
 .track-section__title {
@@ -1538,6 +1548,12 @@ button {
   background: rgba(147, 51, 234, 0.1);
   color: #7e22ce;
   border: 1px solid rgba(147, 51, 234, 0.28);
+}
+
+.report-entry__track--assignment {
+  background: rgba(13, 148, 136, 0.1);
+  color: #0f766e;
+  border: 1px solid rgba(13, 148, 136, 0.28);
 }
 
 /* ==========================================================================
