@@ -37,7 +37,7 @@ const EXPERIMENTS_DATA = [
     description: "Semantic HTML5 layout, validated form inputs, and native audio/video elements.",
     link: TREE_BACKEND + "BACKEND/lab/lAB1",
     report: "report.html#lab-1",
-    sourceReport: BLOB_BACKEND + "BACKEND/lab/lAB1/Report.md",
+    sourceReport: "report-view.html?id=lab-1",
     tags: ["HTML5", "Forms", "Multimedia"]
   },
   {
@@ -52,7 +52,7 @@ const EXPERIMENTS_DATA = [
     description: "Execution contexts, closures, prototypes, and Promises in practice.",
     link: TREE_BACKEND + "BACKEND/lab/Lab5/Lab_05_JS_Concepts",
     report: "report.html#lab-2",
-    sourceReport: BLOB_BACKEND + "BACKEND/lab/Lab5/Lab_05_JS_Concepts/Report.md",
+    sourceReport: "report-view.html?id=lab-2",
     tags: ["JavaScript", "Async/Await", "Closures"]
   },
   {
@@ -67,7 +67,7 @@ const EXPERIMENTS_DATA = [
     description: "DOM tree updates, event delegation, and a live todo app in vanilla JS.",
     link: TREE_BACKEND + "BACKEND/lab/Lab7,8,9",
     report: "report.html#lab-3",
-    sourceReport: BLOB_BACKEND + "BACKEND/lab/Lab7,8,9/Report.md",
+    sourceReport: "report-view.html?id=lab-3",
     tags: ["DOM", "Events", "ES6+"]
   },
   {
@@ -82,7 +82,7 @@ const EXPERIMENTS_DATA = [
     description: "Route and query params, JSON body parsing, and dynamic EJS pages.",
     link: TREE_BACKEND + "BACKEND/lab/Lab12/Lab12A/nodejs-express-lab",
     report: "report.html#lab-4",
-    sourceReport: BLOB_BACKEND + "BACKEND/lab/Lab12/Lab12A/report.md",
+    sourceReport: "report-view.html?id=lab-4",
     tags: ["Node.js", "Express.js", "EJS"]
   },
   {
@@ -97,7 +97,7 @@ const EXPERIMENTS_DATA = [
     description: "Stateful HTTP with cookie-parser, express-session, and secure flags.",
     link: TREE_BACKEND + "BACKEND/lab/Lab12/LAB12b",
     report: "report.html#lab-5",
-    sourceReport: BLOB_BACKEND + "BACKEND/lab/Lab12/LAB12b/report.md",
+    sourceReport: "report-view.html?id=lab-5",
     tags: ["express-session", "Cookies", "Security"]
   },
   {
@@ -112,7 +112,7 @@ const EXPERIMENTS_DATA = [
     description: "Mongoose schemas, validation, unique indexes, and async CRUD operations.",
     link: TREE_BACKEND + "BACKEND/lab/Lab13/mongoose-demo",
     report: "report.html#lab-6",
-    sourceReport: BLOB_BACKEND + "BACKEND/lab/Lab13/report.md",
+    sourceReport: "report-view.html?id=lab-6",
     tags: ["MongoDB", "Mongoose", "CRUD"]
   },
   {
@@ -127,7 +127,7 @@ const EXPERIMENTS_DATA = [
     description: "Full-stack Django app following MVT, with ORM queries and CSRF protection.",
     link: TREE_BACKEND + "BACKEND/lab/LAB15",
     report: "report.html#lab-7",
-    sourceReport: BLOB_BACKEND + "BACKEND/lab/LAB15/report.md",
+    sourceReport: "report-view.html?id=lab-7",
     tags: ["Django", "Python", "SQLite"]
   },
   {
@@ -142,7 +142,7 @@ const EXPERIMENTS_DATA = [
     description: "Session-based login, protected routes, and a persistent todo manager.",
     link: TREE_BACKEND + "BACKEND/lab/Assignment/loginpage",
     report: "report.html#lab-8",
-    sourceReport: BLOB_BACKEND + "BACKEND/lab/Assignment/loginpage/README.md",
+    sourceReport: "report-view.html?id=lab-8",
     tags: ["Express.js", "Auth", "Sessions"]
   },
   {
@@ -157,7 +157,7 @@ const EXPERIMENTS_DATA = [
     description: "Complete Express.js, EJS, and MongoDB Atlas note-taking platform with structured test report.",
     link: TREE_BACKEND + "BACKEND/Note-taking-Test-viva",
     report: "report.html#lab-9",
-    sourceReport: BLOB_BACKEND + "BACKEND/Note-taking-Test-viva/Testreport.md",
+    sourceReport: "report-view.html?id=lab-9",
     tags: ["Node.js", "Express.js", "MongoDB Atlas", "EJS"]
   },
 
@@ -281,7 +281,7 @@ const EXPERIMENTS_DATA = [
     description: "Relational schema modeling with SQLAlchemy (student_management.py) and Node.js Blog App.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/Class15",
     report: "report.html#theory-8",
-    sourceReport: BLOB_BACKEND + "BACKEND/TheoryClass/Unit2/Class15/report.md",
+    sourceReport: "report-view.html?id=theory-8",
     tags: ["SQLite", "SQLAlchemy", "Node.js", "Unit 2"]
   },
   {
@@ -345,7 +345,7 @@ const EXPERIMENTS_DATA = [
     description: "Containerized FastAPI service (python:3.12-slim) published to Docker Hub with automated GitHub Actions CI/CD and full 21-section documentation.",
     link: TREE_PBL + "FASTapi_handsON",
     report: "report.html#pbl-1",
-    sourceReport: BLOB_PBL + "README.md",
+    sourceReport: "report-view.html?id=pbl-1",
     tags: ["FastAPI", "Docker", "Docker Hub", "GitHub Actions"]
   }
 ];

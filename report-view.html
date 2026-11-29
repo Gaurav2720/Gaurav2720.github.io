@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Report Viewer — Gaurav Bhaskar</title>
+  <meta name="description" content="On-site markdown report viewer for Semester 5 Backend Development labs, theory work, and PBL activity.">
+  <meta name="author" content="Gaurav Bhaskar">
+  <meta name="theme-color" content="#0b0b0c">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css?v=12">
+</head>
+<body id="top" class="report-page">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Gaurav Bhaskar — home">
+      <span class="brand__mark">GB</span>
+      <span class="brand__text">
+        Gaurav Bhaskar
+        <small>Backend Development</small>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html#lab-block">Labs</a>
+      <a href="index.html#theory-block">Theory</a>
+      <a href="index.html#pbl">PBL</a>
+      <a href="report.html">Reports</a>
+    </nav>
+
+    <a class="header-cta" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-" target="_blank" rel="noopener noreferrer">
+      GitHub <span aria-hidden="true">&#8599;</span>
+    </a>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="report-hero">
+      <div class="report-hero__inner">
+        <p class="eyebrow">
+          <span class="pulse" aria-hidden="true"></span>
+          <span id="doc-kicker">On-Site Report Viewer</span>
+        </p>
+
+        <h1 id="doc-title">Report<span class="accent">.</span></h1>
+        <p id="doc-subtitle">Loading report content…</p>
+
+        <div class="report-hero__actions">
+          <a class="btn btn--solid btn--lg" id="back-to-reports" href="report.html">
+            Back to Reports <span aria-hidden="true">&#8592;</span>
+          </a>
+          <a class="btn btn--ghost btn--lg" id="code-folder-link" href="index.html" target="_blank" rel="noopener noreferrer" hidden>
+            View Code Folder <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MARKDOWN BODY ===================== -->
+    <div class="report-main">
+      <article class="markdown-body" id="markdown-content">
+        <p class="report-loading">Loading report…</p>
+      </article>
+    </div>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" id="footer">
+    <div class="site-footer__top">
+      <div>
+        <p class="site-footer__kicker">Semester 5 · Backend Development</p>
+        <h2 class="site-footer__title">Gaurav Bhaskar<span class="accent">.</span></h2>
+      </div>
+      <div class="site-footer__links">
+        <a href="index.html#lab-block">Labs <span aria-hidden="true">&#8594;</span></a>
+        <a href="index.html#theory-block">Theory <span aria-hidden="true">&#8594;</span></a>
+        <a href="index.html#pbl">PBL <span aria-hidden="true">&#8594;</span></a>
+        <a href="report.html">Report Index <span aria-hidden="true">&#8594;</span></a>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <span>© <span id="year">2026</span> Gaurav Bhaskar · B.Tech CSE · UPES</span>
+      <a href="#top">Back to top <span aria-hidden="true">&#8593;</span></a>
+    </div>
+  </footer>
+
+  <script src="data/experiments.js?v=12"></script>
+  <script src="report-view.js?v=12"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
