@@ -10,7 +10,7 @@ A consolidated index of the backend engineering course, separated into **Laborat
 | **Portfolio** | [gaurav2720.github.io](https://gaurav2720.github.io/) |
 | **Backend repository** | [Backend-Main-JS-Python-](https://github.com/Gaurav2720/Backend-Main-JS-Python-) |
 | **PBL repository** | [PBl_activity_590012457](https://github.com/Gaurav2720/PBl_activity_590012457) |
-| **Breakdown** | 9 Lab Practicals & Viva · 9 Theory Classes · 2 Assignments · 1 PBL Activity |
+| **Breakdown** | 9 Lab Practicals & Viva · 10 Theory Classes · 2 Assignments · 1 PBL Activity |
 
 ---
 
@@ -30,7 +30,7 @@ A consolidated index of the backend engineering course, separated into **Laborat
 
 ---
 
-## Track 02 · Theory Classes — CSFS3008P (01–09)
+## Track 02 · Theory Classes — CSFS3008P (01–10)
 
 | # | Topic | Unit | Folder |
 |---|---|---|---|
@@ -43,6 +43,7 @@ A consolidated index of the backend engineering course, separated into **Laborat
 | 07 | Relational Data Modeling & Dual-Runtime Scripts | Unit 2 · Class 15 | [`BACKEND/TheoryClass/Unit2/Class15`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/Class15) |
 | 08 | Django Task Manager API, Middleware & Caching | Unit 3 · Django | [`BACKEND/TheoryClass/Unit3/dJango`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit3/dJango) |
 | 09 | Multi-Stage FastAPI Docker & CI/CD Specification | Unit 4 · Docker | [`BACKEND/TheoryClass/Unit4/class_docker`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit4/class_docker) |
+| 10 | Event-Driven Attendance System with Apache Kafka | Unit 5 · Kafka | [`BACKEND/TheoryClass/Unit5/KAFKA`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit5/KAFKA) |
 
 ---
 
@@ -50,8 +51,8 @@ A consolidated index of the backend engineering course, separated into **Laborat
 
 | # | Assignment | Unit | Folder |
 |---|---|---|---|
-| 01 | LocalStorage Notes App | Unit 1 · Assignment 1 | [`BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App) |
-| 02 | PostgreSQL JSONB & GIN Indexing Explorer | Unit 2 · Assignment 2 | [`BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB) |
+| 01 | LocalStorage Notes App | Unit 1 · Assignment 1 | [`BACKEND/TheoryClass/Assignment/LocalStorage Notes App`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Assignment/LocalStorage%20Notes%20App) |
+| 02 | PostgreSQL JSONB & GIN Indexing Explorer | Unit 2 · Assignment 2 | [`BACKEND/TheoryClass/Assignment/PostgreSQL JSONB`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Assignment/PostgreSQL%20JSONB) |
 
 ---
 

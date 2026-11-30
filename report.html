@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=14">
+  <link rel="stylesheet" href="style.css?v=15">
 </head>
 <body id="top" class="report-page">
 
@@ -51,7 +51,7 @@
       <div class="report-hero__inner">
         <p class="eyebrow">
           <span class="pulse" aria-hidden="true"></span>
-          Semester 5 · Report Index · 21 entries
+          Semester 5 · Report Index · 22 entries
         </p>
 
         <h1>Lab, Theory<br>&amp; PBL Reports<span class="accent">.</span></h1>
@@ -95,7 +95,7 @@
           </div>
 
           <div class="report-toc__group">
-            <h3 class="report-toc__group-title">Track 02 — Theory Classes (01—09)</h3>
+            <h3 class="report-toc__group-title">Track 02 — Theory Classes (01—10)</h3>
             <div class="report-toc__grid">
               <a href="#theory-1"><span>01</span> Unit 1 · Express Views</a>
               <a href="#theory-2"><span>02</span> Unit 1 · HTTP &amp; Postman</a>
@@ -106,6 +106,7 @@
               <a href="#theory-7"><span>07</span> Unit 2 · Relational Modeling</a>
               <a href="#theory-8"><span>08</span> Unit 3 · Django API &amp; Cache</a>
               <a href="#theory-9"><span>09</span> Unit 4 · Docker &amp; CI/CD</a>
+              <a href="#theory-10"><span>10</span> Unit 5 · Kafka Attendance</a>
             </div>
           </div>
 
@@ -420,8 +421,8 @@
       <!-- ============ TRACK 02: THEORY UNITS 1-4 ============ -->
       <div class="report-divider" id="track-theory">
         <span class="report-divider__kicker">Track 02</span>
-        <h2 class="report-divider__title">Theory Classes <small>(01—09)</small></h2>
-        <p class="report-divider__desc">Organized according to Units 1–4 of CSFS3008P: server-side programming, FastAPI, SQLAlchemy ORM, Django caching, and Docker CI/CD.</p>
+        <h2 class="report-divider__title">Theory Classes <small>(01—10)</small></h2>
+        <p class="report-divider__desc">Organized according to Units 1–5 of CSFS3008P: server-side programming, FastAPI, SQLAlchemy ORM, Django caching, Docker CI/CD, and Apache Kafka.</p>
       </div>
 
       <!-- ============ THEORY 01 ============ -->
@@ -696,6 +697,37 @@
         </div>
       </article>
 
+      <!-- ============ THEORY 10 ============ -->
+      <article class="report-entry" id="theory-10">
+        <div class="report-entry__meta">
+          <span class="report-entry__num">10</span>
+          <span class="report-entry__track report-entry__track--theory">Theory Work</span>
+          <span class="report-entry__badge">Unit 5 · Kafka</span>
+          <code class="report-entry__folder">BACKEND/TheoryClass/Unit5/KAFKA</code>
+        </div>
+        <div class="report-entry__body">
+          <h2>Event-Driven Attendance System with Apache Kafka</h2>
+          <div class="report-entry__aim">
+            <strong>Aim</strong>
+            To demonstrate asynchronous, event-driven microservice communication with Apache Kafka using an attendance topic.
+          </div>
+          <p>
+            Built three independent Node.js microservices (<code>attendance-service</code>,
+            <code>records-service</code>, and <code>alert-service</code>) communicating over
+            Kafka, demonstrating non-blocking <code>HTTP 202</code> responses, eventual consistency,
+            and fault tolerance.
+          </p>
+          <div class="report-entry__tags">
+            <span class="tag">Kafka</span><span class="tag">Node.js</span>
+            <span class="tag">Microservices</span><span class="tag">Unit 5</span>
+          </div>
+          <div class="report-entry__actions">
+            <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit5/KAFKA" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
+            <a class="btn btn--solid" href="report-view.html?id=theory-10">Open README.md <span aria-hidden="true">&#8594;</span></a>
+          </div>
+        </div>
+      </article>
+
       <!-- ============ TRACK 03: THEORY ASSIGNMENTS ============ -->
       <div class="report-divider" id="track-assignments">
         <span class="report-divider__kicker">Track 03</span>
@@ -709,7 +741,7 @@
           <span class="report-entry__num">01</span>
           <span class="report-entry__track report-entry__track--assignment">Assignment</span>
           <span class="report-entry__badge">Assignment 1 · Unit 1</span>
-          <code class="report-entry__folder">BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App</code>
+          <code class="report-entry__folder">BACKEND/TheoryClass/Assignment/LocalStorage Notes App</code>
         </div>
         <div class="report-entry__body">
           <h2>LocalStorage Notes App (Client-Side Storage)</h2>
@@ -727,7 +759,7 @@
             <span class="tag">JavaScript</span><span class="tag">Assignment 1</span>
           </div>
           <div class="report-entry__actions">
-            <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
+            <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Assignment/LocalStorage%20Notes%20App" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
             <span class="report-entry__note">Assignment 1 · code only</span>
           </div>
         </div>
@@ -739,7 +771,7 @@
           <span class="report-entry__num">02</span>
           <span class="report-entry__track report-entry__track--assignment">Assignment</span>
           <span class="report-entry__badge">Assignment 2 · Unit 2</span>
-          <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB</code>
+          <code class="report-entry__folder">BACKEND/TheoryClass/Assignment/PostgreSQL JSONB</code>
         </div>
         <div class="report-entry__body">
           <h2>PostgreSQL JSONB &amp; GIN Indexing Explorer</h2>
@@ -757,7 +789,7 @@
             <span class="tag">GIN Index</span><span class="tag">Assignment 2</span>
           </div>
           <div class="report-entry__actions">
-            <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
+            <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Assignment/PostgreSQL%20JSONB" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
             <span class="report-entry__note">Assignment 2 · code only</span>
           </div>
         </div>

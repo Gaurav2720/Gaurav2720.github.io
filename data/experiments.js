@@ -297,9 +297,24 @@ const EXPERIMENTS_DATA = [
     sourceReport: null,
     tags: ["Docker", "CI/CD", "DevOps", "Unit 4"]
   },
+  {
+    id: "theory-10",
+    num: 10,
+    title: "Event-Driven Attendance System with Apache Kafka",
+    track: "THEORY",
+    trackLabel: "Theory Work",
+    category: "NODE",
+    categoryLabel: "Unit 5 · Kafka",
+    subCategory: "BACKEND/TheoryClass/Unit5/KAFKA",
+    description: "Three decoupled Node.js microservices communicating asynchronously via Apache Kafka topics.",
+    link: TREE_BACKEND + "BACKEND/TheoryClass/Unit5/KAFKA",
+    report: "report.html#theory-10",
+    sourceReport: "report-view.html?id=theory-10",
+    tags: ["Kafka", "Node.js", "Microservices", "Unit 5"]
+  },
 
   // =========================================================================
-  // 3. ASSIGNMENTS (Unit 1 & Unit 2) — 01 to 02
+  // 3. ASSIGNMENTS (BACKEND/TheoryClass/Assignment/) — 01 to 02
   // =========================================================================
   {
     id: "assignment-1",
@@ -308,10 +323,10 @@ const EXPERIMENTS_DATA = [
     track: "ASSIGNMENT",
     trackLabel: "Assignment",
     category: "FRONTEND",
-    categoryLabel: "Assignment 1 · Unit 1",
-    subCategory: "BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App",
+    categoryLabel: "Assignment 1",
+    subCategory: "BACKEND/TheoryClass/Assignment/LocalStorage Notes App",
     description: "Persistent browser notes using Web Storage API, JSON.stringify, and JSON.parse.",
-    link: TREE_BACKEND + "BACKEND/TheoryClass/Unit1/Assignment1-LocalStorage-Notes-App",
+    link: TREE_BACKEND + "BACKEND/TheoryClass/Assignment/LocalStorage%20Notes%20App",
     report: "report.html#assignment-1",
     sourceReport: null,
     tags: ["Web Storage", "localStorage", "JavaScript", "Assignment 1"]
@@ -323,10 +338,10 @@ const EXPERIMENTS_DATA = [
     track: "ASSIGNMENT",
     trackLabel: "Assignment",
     category: "NODE",
-    categoryLabel: "Assignment 2 · Unit 2",
-    subCategory: "BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB",
+    categoryLabel: "Assignment 2",
+    subCategory: "BACKEND/TheoryClass/Assignment/PostgreSQL JSONB",
     description: "Semi-structured PostgreSQL JSONB queries, containment operators, and GIN indexes.",
-    link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/Assignment2-PostgreSQL-JSONB",
+    link: TREE_BACKEND + "BACKEND/TheoryClass/Assignment/PostgreSQL%20JSONB",
     report: "report.html#assignment-2",
     sourceReport: null,
     tags: ["PostgreSQL", "JSONB", "GIN Index", "Assignment 2"]
