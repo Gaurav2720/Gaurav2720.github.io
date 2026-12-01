@@ -1,29 +1,29 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Lab, Theory &amp; PBL Reports — Gaurav Bhaskar</title>
-  <meta name="description" content="Consolidated Semester 5 Backend Development reports — Lab Practicals, Theory Units 1–4, and PBL Activity by Gaurav Bhaskar.">
+  <title>Lab, Theory &amp; PBL Reports â€” Gaurav Bhaskar</title>
+  <meta name="description" content="Consolidated Semester 5 Backend Development reports â€” Lab Practicals, Theory Units 1â€“4, and PBL Activity by Gaurav Bhaskar.">
   <meta name="author" content="Gaurav Bhaskar">
   <meta name="theme-color" content="#0b0b0c">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Lab, Theory &amp; PBL Reports — Gaurav Bhaskar">
+  <meta property="og:title" content="Lab, Theory &amp; PBL Reports â€” Gaurav Bhaskar">
   <meta property="og:description" content="Every backend experiment, theory class, and PBL project documented: HTML5, JavaScript, Express, MongoDB, Django, FastAPI, PostgreSQL JSONB, and Docker CI/CD.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=16">
 </head>
 <body id="top" class="report-page">
 
   <!-- ===================== HEADER ===================== -->
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Gaurav Bhaskar — home">
+    <a class="brand" href="index.html" aria-label="Gaurav Bhaskar â€” home">
       <span class="brand__mark">GB</span>
       <span class="brand__text">
         Gaurav Bhaskar
@@ -51,14 +51,14 @@
       <div class="report-hero__inner">
         <p class="eyebrow">
           <span class="pulse" aria-hidden="true"></span>
-          Semester 5 · Report Index · 22 entries
+          Semester 5 Â· Report Index Â· 22 entries
         </p>
 
         <h1>Lab, Theory<br>&amp; PBL Reports<span class="accent">.</span></h1>
 
         <p>
           One page for the whole paper trail, cleanly separated into Laboratory Practicals,
-          Theory Classes (Units 1–4), Theory Assignments, and Project-Based Learning (PBL).
+          Theory Classes (Units 1â€“4), Theory Assignments, and Project-Based Learning (PBL).
           Every entry lists its aim, what was built, its repository folder, and an on-site
           link to the full report.
         </p>
@@ -68,7 +68,12 @@
           <a class="btn btn--ghost btn--lg" href="report-view.html?id=index">
             Open report.md <span aria-hidden="true">&#8594;</span>
           </a>
+          <button class="btn btn--ghost btn--lg" id="download-all-pdf-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Download All as PDF
+          </button>
         </div>
+        <div id="pdf-download-status" class="pdf-download-status" hidden></div>
       </div>
     </section>
 
@@ -80,7 +85,7 @@
         <h2>Jump to an entry</h2>
         <div class="report-toc__sections">
           <div class="report-toc__group">
-            <h3 class="report-toc__group-title">Track 01 — Laboratory Practicals &amp; Viva (01—09)</h3>
+            <h3 class="report-toc__group-title">Track 01 â€” Laboratory Practicals &amp; Viva (01â€”09)</h3>
             <div class="report-toc__grid">
               <a href="#lab-1"><span>01</span> HTML5 Structure</a>
               <a href="#lab-2"><span>02</span> JavaScript Core</a>
@@ -95,31 +100,31 @@
           </div>
 
           <div class="report-toc__group">
-            <h3 class="report-toc__group-title">Track 02 — Theory Classes (01—10)</h3>
+            <h3 class="report-toc__group-title">Track 02 â€” Theory Classes (01â€”10)</h3>
             <div class="report-toc__grid">
-              <a href="#theory-1"><span>01</span> Unit 1 · Express Views</a>
-              <a href="#theory-2"><span>02</span> Unit 1 · HTTP &amp; Postman</a>
-              <a href="#theory-3"><span>03</span> Unit 1 · Cookie Security</a>
-              <a href="#theory-4"><span>04</span> Unit 2 · SQLAlchemy ORM</a>
-              <a href="#theory-5"><span>05</span> Unit 2 · FastAPI Setup</a>
-              <a href="#theory-6"><span>06</span> Unit 2 · FastAPI CRUD</a>
-              <a href="#theory-7"><span>07</span> Unit 2 · Relational Modeling</a>
-              <a href="#theory-8"><span>08</span> Unit 3 · Django API &amp; Cache</a>
-              <a href="#theory-9"><span>09</span> Unit 4 · Docker &amp; CI/CD</a>
-              <a href="#theory-10"><span>10</span> Unit 5 · Kafka Attendance</a>
+              <a href="#theory-1"><span>01</span> Unit 1 Â· Express Views</a>
+              <a href="#theory-2"><span>02</span> Unit 1 Â· HTTP &amp; Postman</a>
+              <a href="#theory-3"><span>03</span> Unit 1 Â· Cookie Security</a>
+              <a href="#theory-4"><span>04</span> Unit 2 Â· SQLAlchemy ORM</a>
+              <a href="#theory-5"><span>05</span> Unit 2 Â· FastAPI Setup</a>
+              <a href="#theory-6"><span>06</span> Unit 2 Â· FastAPI CRUD</a>
+              <a href="#theory-7"><span>07</span> Unit 2 Â· Relational Modeling</a>
+              <a href="#theory-8"><span>08</span> Unit 3 Â· Django API &amp; Cache</a>
+              <a href="#theory-9"><span>09</span> Unit 4 Â· Docker &amp; CI/CD</a>
+              <a href="#theory-10"><span>10</span> Unit 5 Â· Kafka Attendance</a>
             </div>
           </div>
 
           <div class="report-toc__group">
-            <h3 class="report-toc__group-title">Track 03 — Theory Assignments (01—02)</h3>
+            <h3 class="report-toc__group-title">Track 03 â€” Theory Assignments (01â€”02)</h3>
             <div class="report-toc__grid">
-              <a href="#assignment-1"><span>01</span> Assignment 1 · LocalStorage App</a>
-              <a href="#assignment-2"><span>02</span> Assignment 2 · PostgreSQL JSONB</a>
+              <a href="#assignment-1"><span>01</span> Assignment 1 Â· LocalStorage App</a>
+              <a href="#assignment-2"><span>02</span> Assignment 2 Â· PostgreSQL JSONB</a>
             </div>
           </div>
 
           <div class="report-toc__group">
-            <h3 class="report-toc__group-title">Track 04 — PBL Activity (01)</h3>
+            <h3 class="report-toc__group-title">Track 04 â€” PBL Activity (01)</h3>
             <div class="report-toc__grid">
               <a href="#pbl-1"><span>01</span> FastAPI Docker &amp; GitHub Actions</a>
             </div>
@@ -130,7 +135,7 @@
       <!-- ============ TRACK 01: LABORATORY PRACTICALS ============ -->
       <div class="report-divider" id="track-practicals">
         <span class="report-divider__kicker">Track 01</span>
-        <h2 class="report-divider__title">Laboratory Practicals &amp; Viva <small>(01—09)</small></h2>
+        <h2 class="report-divider__title">Laboratory Practicals &amp; Viva <small>(01â€”09)</small></h2>
         <p class="report-divider__desc">Core syllabus experiments conducted during practical laboratory sessions with working code and documented lab reports.</p>
       </div>
 
@@ -240,7 +245,7 @@
           <h2>Express Server Routing &amp; EJS Server-Side Rendering</h2>
           <div class="report-entry__aim">
             <strong>Aim</strong>
-            To build and configure a backend web server with Node.js and Express.js, demonstrating the request–response cycle, routing, route and query parameters, body parsing and EJS server-side templating.
+            To build and configure a backend web server with Node.js and Express.js, demonstrating the requestâ€“response cycle, routing, route and query parameters, body parsing and EJS server-side templating.
           </div>
           <p>
             Configured Express with <code>express.json()</code> and
@@ -404,8 +409,8 @@
           </div>
           <p>
             Implemented the project structure, backend routes, note CRUD and templated
-            views, then documented the complete build step by step — setup, dependencies,
-            folder structure, server file and views — in the lab test report.
+            views, then documented the complete build step by step â€” setup, dependencies,
+            folder structure, server file and views â€” in the lab test report.
           </p>
           <div class="report-entry__tags">
             <span class="tag">Node.js</span><span class="tag">Express</span>
@@ -421,8 +426,8 @@
       <!-- ============ TRACK 02: THEORY UNITS 1-4 ============ -->
       <div class="report-divider" id="track-theory">
         <span class="report-divider__kicker">Track 02</span>
-        <h2 class="report-divider__title">Theory Classes <small>(01—10)</small></h2>
-        <p class="report-divider__desc">Organized according to Units 1–5 of CSFS3008P: server-side programming, FastAPI, SQLAlchemy ORM, Django caching, Docker CI/CD, and Apache Kafka.</p>
+        <h2 class="report-divider__title">Theory Classes <small>(01â€”10)</small></h2>
+        <p class="report-divider__desc">Organized according to Units 1â€“5 of CSFS3008P: server-side programming, FastAPI, SQLAlchemy ORM, Django caching, Docker CI/CD, and Apache Kafka.</p>
       </div>
 
       <!-- ============ THEORY 01 ============ -->
@@ -430,7 +435,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">01</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 1 · Class 1</span>
+          <span class="report-entry__badge">Unit 1 Â· Class 1</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit1/Class1</code>
         </div>
         <div class="report-entry__body">
@@ -449,7 +454,7 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit1/Class1" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">No standalone report · code only</span>
+            <span class="report-entry__note">No standalone report Â· code only</span>
           </div>
         </div>
       </article>
@@ -459,7 +464,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">02</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 1 · Class 2</span>
+          <span class="report-entry__badge">Unit 1 Â· Class 2</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit1/Class2</code>
         </div>
         <div class="report-entry__body">
@@ -478,7 +483,7 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit1/Class2" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">No standalone report · code only</span>
+            <span class="report-entry__note">No standalone report Â· code only</span>
           </div>
         </div>
       </article>
@@ -488,7 +493,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">03</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 1 · Class 5</span>
+          <span class="report-entry__badge">Unit 1 Â· Class 5</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit1/class5</code>
         </div>
         <div class="report-entry__body">
@@ -508,7 +513,7 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit1/class5" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">No standalone report · code only</span>
+            <span class="report-entry__note">No standalone report Â· code only</span>
           </div>
         </div>
       </article>
@@ -518,7 +523,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">04</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 2 · ORM</span>
+          <span class="report-entry__badge">Unit 2 Â· ORM</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/ORM</code>
         </div>
         <div class="report-entry__body">
@@ -537,7 +542,7 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/ORM" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">No standalone report · code only</span>
+            <span class="report-entry__note">No standalone report Â· code only</span>
           </div>
         </div>
       </article>
@@ -548,7 +553,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">05</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 2 · Class 3</span>
+          <span class="report-entry__badge">Unit 2 Â· Class 3</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/class3</code>
         </div>
         <div class="report-entry__body">
@@ -568,7 +573,7 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/class3" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">No standalone report · code only</span>
+            <span class="report-entry__note">No standalone report Â· code only</span>
           </div>
         </div>
       </article>
@@ -579,7 +584,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">06</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 2 · Class 4</span>
+          <span class="report-entry__badge">Unit 2 Â· Class 4</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/class4</code>
         </div>
         <div class="report-entry__body">
@@ -599,7 +604,7 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/class4" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">No standalone report · code only</span>
+            <span class="report-entry__note">No standalone report Â· code only</span>
           </div>
         </div>
       </article>
@@ -610,7 +615,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">07</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 2 · Class 15</span>
+          <span class="report-entry__badge">Unit 2 Â· Class 15</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit2/Class15</code>
         </div>
         <div class="report-entry__body">
@@ -620,8 +625,8 @@
             To model a relational schema and implement it with SQLAlchemy (Python) and Node.js.
           </div>
           <p>
-            Produced the conceptual data model — Customer, Product, Cart, Order and the
-            CartItem junction — then implemented <code>student_management.py</code> in Python
+            Produced the conceptual data model â€” Customer, Product, Cart, Order and the
+            CartItem junction â€” then implemented <code>student_management.py</code> in Python
             with SQLAlchemy and <code>blog_application.js</code> in Node.js.
           </p>
           <div class="report-entry__tags">
@@ -640,7 +645,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">08</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 3 · Django</span>
+          <span class="report-entry__badge">Unit 3 Â· Django</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit3/dJango</code>
         </div>
         <div class="report-entry__body">
@@ -662,7 +667,7 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit3/dJango" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">Unit 3 · code &amp; tests</span>
+            <span class="report-entry__note">Unit 3 Â· code &amp; tests</span>
           </div>
         </div>
       </article>
@@ -672,7 +677,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">09</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 4 · Docker</span>
+          <span class="report-entry__badge">Unit 4 Â· Docker</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit4/class_docker</code>
         </div>
         <div class="report-entry__body">
@@ -692,7 +697,7 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit4/class_docker" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">Unit 4 · code &amp; Dockerfile</span>
+            <span class="report-entry__note">Unit 4 Â· code &amp; Dockerfile</span>
           </div>
         </div>
       </article>
@@ -702,7 +707,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">10</span>
           <span class="report-entry__track report-entry__track--theory">Theory Work</span>
-          <span class="report-entry__badge">Unit 5 · Kafka</span>
+          <span class="report-entry__badge">Unit 5 Â· Kafka</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Unit5/KAFKA</code>
         </div>
         <div class="report-entry__body">
@@ -731,7 +736,7 @@
       <!-- ============ TRACK 03: THEORY ASSIGNMENTS ============ -->
       <div class="report-divider" id="track-assignments">
         <span class="report-divider__kicker">Track 03</span>
-        <h2 class="report-divider__title">Theory Assignments <small>(01—02)</small></h2>
+        <h2 class="report-divider__title">Theory Assignments <small>(01â€”02)</small></h2>
         <p class="report-divider__desc">Standalone Unit 1 &amp; Unit 2 assignments: client-side Web Storage and PostgreSQL JSONB with GIN indexing.</p>
       </div>
 
@@ -740,7 +745,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">01</span>
           <span class="report-entry__track report-entry__track--assignment">Assignment</span>
-          <span class="report-entry__badge">Assignment 1 · Unit 1</span>
+          <span class="report-entry__badge">Assignment 1 Â· Unit 1</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Assignment/LocalStorage Notes App</code>
         </div>
         <div class="report-entry__body">
@@ -760,7 +765,7 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Assignment/LocalStorage%20Notes%20App" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">Assignment 1 · code only</span>
+            <span class="report-entry__note">Assignment 1 Â· code only</span>
           </div>
         </div>
       </article>
@@ -770,7 +775,7 @@
         <div class="report-entry__meta">
           <span class="report-entry__num">02</span>
           <span class="report-entry__track report-entry__track--assignment">Assignment</span>
-          <span class="report-entry__badge">Assignment 2 · Unit 2</span>
+          <span class="report-entry__badge">Assignment 2 Â· Unit 2</span>
           <code class="report-entry__folder">BACKEND/TheoryClass/Assignment/PostgreSQL JSONB</code>
         </div>
         <div class="report-entry__body">
@@ -790,7 +795,7 @@
           </div>
           <div class="report-entry__actions">
             <a class="btn btn--ghost" href="https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Assignment/PostgreSQL%20JSONB" target="_blank" rel="noopener noreferrer">View code folder <span aria-hidden="true">&#8599;</span></a>
-            <span class="report-entry__note">Assignment 2 · code only</span>
+            <span class="report-entry__note">Assignment 2 Â· code only</span>
           </div>
         </div>
       </article>
@@ -798,7 +803,7 @@
       <!-- ============ TRACK 04: PBL ACTIVITY ============ -->
       <div class="report-divider" id="track-pbl">
         <span class="report-divider__kicker">Track 04</span>
-        <h2 class="report-divider__title">PBL — Project-Based Learning <small>(01)</small></h2>
+        <h2 class="report-divider__title">PBL â€” Project-Based Learning <small>(01)</small></h2>
         <p class="report-divider__desc">Independent Project-Based Learning (SAP ID: 590012457) hosted in <code>PBl_activity_590012457</code>: containerized FastAPI service with automated Docker Hub CI/CD.</p>
       </div>
 
@@ -851,7 +856,7 @@
   <footer class="site-footer" id="footer">
     <div class="site-footer__top">
       <div>
-        <p class="site-footer__kicker">Semester 5 · Backend Development</p>
+        <p class="site-footer__kicker">Semester 5 Â· Backend Development</p>
         <h2 class="site-footer__title">Gaurav Bhaskar<span class="accent">.</span></h2>
       </div>
       <div class="site-footer__links">
@@ -865,11 +870,16 @@
     </div>
 
     <div class="site-footer__bottom">
-      <span>© <span id="year">2026</span> Gaurav Bhaskar · B.Tech CSE · UPES</span>
+      <span>Â© <span id="year">2026</span> Gaurav Bhaskar Â· B.Tech CSE Â· UPES</span>
       <a href="#top">Back to top <span aria-hidden="true">&#8593;</span></a>
     </div>
   </footer>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="data/experiments.js?v=16"></script>
+  <script src="pdf-export.js?v=16"></script>
+  <script src="report-page.js?v=16"></script>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
