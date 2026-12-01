@@ -16,16 +16,16 @@ A consolidated index of the backend engineering course, separated into **Laborat
 
 ## Track 01 · Laboratory Practicals & Viva (01–08)
 
-| # | Experiment | Lab | Folder |
+| # | Experiment | Lab | Report |
 |---|---|---|---|
-| 01 | HTML5 Semantic Structure & Form Controls | Lab 1 | [`BACKEND/lab/lAB1`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/lAB1) |
-| 02 | Core JavaScript Engine & Async Foundations | Lab 5 | [`BACKEND/lab/Lab5/Lab_05_JS_Concepts`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/Lab5/Lab_05_JS_Concepts) |
-| 03 | DOM Manipulation, Events & Todo Application | Lab 7, 8, 9 | [`BACKEND/lab/Lab7,8,9`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/Lab7,8,9) |
-| 04 | Express Routing & EJS Server-Side Rendering | Lab 12A | [`BACKEND/lab/Lab12/Lab12A/nodejs-express-lab`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/Lab12/Lab12A/nodejs-express-lab) |
-| 05 | Cookies & Express Sessions | Lab 12B | [`BACKEND/lab/Lab12/LAB12b`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/Lab12/LAB12b) |
-| 06 | MongoDB & Mongoose CRUD | Lab 13 | [`BACKEND/lab/Lab13/mongoose-demo`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/Lab13/mongoose-demo) |
-| 07 | Django Todo Application & SQLite | Lab 15 | [`BACKEND/lab/LAB15`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/LAB15) |
-| 08 | Note-Taking & Viva Examination Portal | Midsem Viva | [`BACKEND/Note-taking-Test-viva`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/Note-taking-Test-viva) |
+| 01 | HTML5 Semantic Structure & Form Controls | Lab 1 | [`BACKEND/lab/lAB1/Report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/lab/lAB1/Report.md) |
+| 02 | Core JavaScript Engine & Async Foundations | Lab 5 | [`BACKEND/lab/Lab5/Lab_05_JS_Concepts/Report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/lab/Lab5/Lab_05_JS_Concepts/Report.md) |
+| 03 | DOM Manipulation, Events & Todo Application | Lab 7, 8, 9 | [`BACKEND/lab/Lab7,8,9/Report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/lab/Lab7,8,9/Report.md) |
+| 04 | Express Routing & EJS Server-Side Rendering | Lab 12A | [`BACKEND/lab/Lab12/Lab12A/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/lab/Lab12/Lab12A/report.md) |
+| 05 | Cookies & Express Sessions | Lab 12B | [`BACKEND/lab/Lab12/LAB12b/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/lab/Lab12/LAB12b/report.md) |
+| 06 | MongoDB & Mongoose CRUD | Lab 13 | [`BACKEND/lab/Lab13/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/lab/Lab13/report.md) |
+| 07 | Django Todo Application & SQLite | Lab 15 | [`BACKEND/lab/LAB15/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/lab/LAB15/report.md) |
+| 08 | Note-Taking & Viva Examination Portal | Midsem Viva | [`BACKEND/Note-taking-Test-viva/Testreport.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/Note-taking-Test-viva/Testreport.md) |
 
 ---
 
