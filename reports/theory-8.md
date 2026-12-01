@@ -1,51 +1,27 @@
-# Lab Exercise: Data Modeling (Lecture 15)
+# Unit 3 Django — Report: Task Manager API (Middleware, Caching & Testing)
 
-## 1. Conceptual Data Model for E-Commerce System
-
-### Entities and Attributes
-- **Customer**: `id`, `name`, `email`, `password_hash`, `phone`, `address`
-- **Product**: `id`, `name`, `description`, `price`, `stock_quantity`, `category_id`
-- **Cart**: `id`, `customer_id`, `created_at`
-- **Order**: `id`, `customer_id`, `total_amount`, `status`, `order_date`, `shipping_address`
-
-### Relationships
-- **Customer (1) to (1) Cart**: A customer has one active shopping cart.
-- **Customer (1) to (M) Order**: A customer can place multiple orders over time.
-- **Cart (M) to (N) Product**: A cart can contain multiple products, and a product can be in multiple carts. This is logically resolved using a **CartItem** junction entity (`cart_id`, `product_id`, `quantity`).
-- **Order (M) to (N) Product**: An order can contain multiple products, and a product can appear in multiple orders. This is logically resolved using an **OrderItem** junction entity (`order_id`, `product_id`, `quantity`, `price_at_purchase`).
-
-### Constraints
-- Customer `email` must be unique and not null.
-- Product `price` must be greater than 0.
-- Order `status` should be restricted by an enum (e.g., 'Pending', 'Processing', 'Shipped', 'Delivered', 'Cancelled').
+**Course:** Backend Development (`CSFS3008P`) — Unit 3  
+**Student:** Gaurav Bhaskar (`590012457`)  
+**Directory:** `BACKEND/TheoryClass/Unit3/dJango/`
 
 ---
 
-## 2. SQLAlchemy Implementation (Student Management System)
-
-The SQLAlchemy models have been implemented in `student_management.py`. 
-
-### Key Implementations:
-- **Relationships**: Established `back_populates` relationships between `Department`, `Student`, `Course`, and `Enrollment`.
-- **Cascade Behavior**: Added `cascade="all, delete-orphan"` to the `enrollments` relationship in the `Student` and `Course` models. This ensures that if a student is deleted, their associated enrollment records in the junction table are also automatically deleted, maintaining database integrity and preventing orphaned records.
-
-### CRUD Operations Demonstrated:
-1. **Create**: Adds a new `Department` and a new `Student` assigned to that department.
-2. **Read**: Queries and retrieves all students who belong to the "CSE" branch.
-3. **Update**: Modifies the branch of a specific student from "CSE" to "IT".
-4. **Delete**: Deletes the student from the database and programmatically verifies that their associated `Enrollment` records were successfully deleted via the cascade rule.
+## 1. Objective
+To build a modular **Django** REST API demonstrating Unit 3 concepts: framework routing, custom middleware logging, in-memory caching, error handling, and automated unit tests.
 
 ---
 
-## 3. Mongoose Schemas (Blog Application)
+## 2. Implementation Summary
+- **`project_core/settings.py` & `urls.py`:** Configures `tasks` app, SQLite (`db.sqlite3`), `LocMemCache`, and `RequestTimingMiddleware`.
+- **`tasks/models.py` & `admin.py`:** `Task` model (`title`, `description`, `completed`, `created_at`) with `to_dict()` serialization and Django Admin registration.
+- **`tasks/middleware.py`:** `RequestTimingMiddleware` measures request execution time, logs `METHOD PATH -> STATUS (ms)`, and sets the `X-Process-Time-Ms` header.
+- **`tasks/views.py` & `urls.py`:**
+  - `GET /api/tasks/` — Uses `cache.get("all_tasks_list")` / `cache.set(..., timeout=30)` and reports `"source": "cache"` vs `"database"`.
+  - `POST /api/tasks/` — Validates JSON and `title`, creates task (`201`), invalidates cache.
+  - `GET / PATCH / DELETE /api/tasks/<id>/` — Handles `404` for missing tasks, `400` for invalid JSON, and invalidates cache on writes.
+- **`tasks/tests.py`:** Automated `TestCase` verifying creation, cache hits, `X-Process-Time-Ms` header, and `400`/`404` responses (`Ran 2 tests in 0.019s — OK`).
 
-The Mongoose schemas have been implemented in `blog_application.js`.
+---
 
-### Key Implementations:
-- **Models**: Defines a `Post` model and an embedded `commentSchema`.
-- **Validations applied**:
-  - `required`: Ensured title, content, and author fields are mandatory.
-  - `minlength` & `maxlength`: Limited the bounds of text for `title` and `content`.
-  - `unique`: Applied to the post `title`.
-  - `enum`: Ensures the `status` of a post can only be 'draft', 'published', or 'archived'.
-- **Timestamps**: Uses `createdAt` and a pre-save hook to automatically manage the `updatedAt` field on posts.
+## 3. Key Learning Outcomes
+- Learned how Django middleware wraps every request/response cycle and how caching with write invalidation reduces database queries.

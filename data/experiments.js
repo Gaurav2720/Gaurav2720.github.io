@@ -1,7 +1,7 @@
 /**
  * GAURAV BHASKAR — SEMESTER 5 BACKEND DEVELOPMENT DATA
  * Repositories:
- *   - https://github.com/Gaurav2720/Backend-Main-JS-Python- (Main backend labs & theory units)
+ *   - https://github.com/Gaurav2720/Backend-Main-JS-Python- (Main backend labs, theory units & assignments)
  *   - https://github.com/Gaurav2720/PBl_activity_590012457 (PBL: FastAPI, Docker & CI/CD)
  *   - https://github.com/Gaurav2720/Gaurav2720.github.io (Portfolio site)
  *
@@ -10,7 +10,7 @@
  *   num          -> per-track display number (1..N)
  *   link         -> code folder in the respective repository
  *   report       -> on-site report section (report.html#...)
- *   sourceReport -> on-site markdown viewer (report-view.html?id=...) or null
+ *   sourceReport -> on-site markdown viewer (report-view.html?id=...)
  */
 
 const REPO_BACKEND = "https://github.com/Gaurav2720/Backend-Main-JS-Python-";
@@ -21,7 +21,7 @@ const TREE_PBL = REPO_PBL + "/tree/main/";
 
 const EXPERIMENTS_DATA = [
   // =========================================================================
-  // 1. LABORATORY PRACTICALS (BACKEND/lab/ & Viva) — 01 to 09
+  // 1. LABORATORY PRACTICALS (BACKEND/lab/ & Viva) — 01 to 08
   // =========================================================================
   {
     id: "lab-1",
@@ -131,21 +131,6 @@ const EXPERIMENTS_DATA = [
   {
     id: "lab-8",
     num: 8,
-    title: "Authentication Flow & Todo Service",
-    track: "LAB",
-    trackLabel: "Lab Practical",
-    category: "NODE",
-    categoryLabel: "Lab Assignment",
-    subCategory: "BACKEND/lab/Assignment/loginpage",
-    description: "Session-based login, protected routes, and a persistent todo manager.",
-    link: TREE_BACKEND + "BACKEND/lab/Assignment/loginpage",
-    report: "report.html#lab-8",
-    sourceReport: "report-view.html?id=lab-8",
-    tags: ["Express.js", "Auth", "Sessions"]
-  },
-  {
-    id: "lab-9",
-    num: 9,
     title: "Full-Stack Note-Taking & Viva Examination Portal",
     track: "LAB",
     trackLabel: "Lab Practical",
@@ -154,13 +139,13 @@ const EXPERIMENTS_DATA = [
     subCategory: "BACKEND/Note-taking-Test-viva",
     description: "Complete Express.js, EJS, and MongoDB Atlas note-taking platform with structured test report.",
     link: TREE_BACKEND + "BACKEND/Note-taking-Test-viva",
-    report: "report.html#lab-9",
-    sourceReport: "report-view.html?id=lab-9",
+    report: "report.html#lab-8",
+    sourceReport: "report-view.html?id=lab-8",
     tags: ["Node.js", "Express.js", "MongoDB Atlas", "EJS"]
   },
 
   // =========================================================================
-  // 2. THEORY WORK (BACKEND/TheoryClass/Unit1–Unit4) — 01 to 09
+  // 2. THEORY WORK (BACKEND/TheoryClass/Unit1–Unit5) — 01 to 10
   // =========================================================================
   {
     id: "theory-1",
@@ -174,7 +159,7 @@ const EXPERIMENTS_DATA = [
     description: "Express.js setup with EJS view engine and modular routing bound to dynamic student records.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit1/Class1",
     report: "report.html#theory-1",
-    sourceReport: null,
+    sourceReport: "report-view.html?id=theory-1",
     tags: ["Express.js", "EJS", "Routing", "Unit 1"]
   },
   {
@@ -189,7 +174,7 @@ const EXPERIMENTS_DATA = [
     description: "Inspecting HTTP headers, status code families, and validating REST endpoints with Postman.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit1/Class2",
     report: "report.html#theory-2",
-    sourceReport: null,
+    sourceReport: "report-view.html?id=theory-2",
     tags: ["HTTP", "Postman", "DevTools", "Unit 1"]
   },
   {
@@ -204,7 +189,7 @@ const EXPERIMENTS_DATA = [
     description: "Express cookie attributes (maxAge, httpOnly, secure) and server-side express-session management.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit1/class5",
     report: "report.html#theory-3",
-    sourceReport: null,
+    sourceReport: "report-view.html?id=theory-3",
     tags: ["Cookies", "Express-Session", "Security", "Unit 1"]
   },
   {
@@ -219,7 +204,7 @@ const EXPERIMENTS_DATA = [
     description: "SQLAlchemy 2.x declarative models, relational mappings, and SQLite persistence (students.db).",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/ORM",
     report: "report.html#theory-4",
-    sourceReport: null,
+    sourceReport: "report-view.html?id=theory-4",
     tags: ["ORM", "SQLAlchemy", "SQLite", "Unit 2"]
   },
   {
@@ -234,7 +219,7 @@ const EXPERIMENTS_DATA = [
     description: "FastAPI fundamentals, ASGI server lifecycle with Uvicorn, and interactive OpenAPI documentation.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/class3",
     report: "report.html#theory-5",
-    sourceReport: null,
+    sourceReport: "report-view.html?id=theory-5",
     tags: ["FastAPI", "ASGI", "Uvicorn", "Unit 2"]
   },
   {
@@ -249,7 +234,7 @@ const EXPERIMENTS_DATA = [
     description: "RESTful CRUD routes in FastAPI with Pydantic BaseModel schemas and automatic validation.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit2/class4",
     report: "report.html#theory-6",
-    sourceReport: null,
+    sourceReport: "report-view.html?id=theory-6",
     tags: ["FastAPI", "Pydantic", "REST API", "Unit 2"]
   },
   {
@@ -279,7 +264,7 @@ const EXPERIMENTS_DATA = [
     description: "REST endpoints, custom RequestTimingMiddleware, LocMemCache invalidation, and Django unit tests.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit3/dJango",
     report: "report.html#theory-8",
-    sourceReport: null,
+    sourceReport: "report-view.html?id=theory-8",
     tags: ["Django", "Middleware", "Caching", "Unit 3"]
   },
   {
@@ -294,7 +279,7 @@ const EXPERIMENTS_DATA = [
     description: "Multi-stage FastAPI Dockerfile, Docker Hub container registry, and GitHub Actions workflow setup.",
     link: TREE_BACKEND + "BACKEND/TheoryClass/Unit4/class_docker",
     report: "report.html#theory-9",
-    sourceReport: null,
+    sourceReport: "report-view.html?id=theory-9",
     tags: ["Docker", "CI/CD", "DevOps", "Unit 4"]
   },
   {
@@ -314,7 +299,7 @@ const EXPERIMENTS_DATA = [
   },
 
   // =========================================================================
-  // 3. ASSIGNMENTS (BACKEND/TheoryClass/Assignment/) — 01 to 02
+  // 3. ASSIGNMENTS (BACKEND/Assignments/) — 01 to 02
   // =========================================================================
   {
     id: "assignment-1",
@@ -323,12 +308,12 @@ const EXPERIMENTS_DATA = [
     track: "ASSIGNMENT",
     trackLabel: "Assignment",
     category: "FRONTEND",
-    categoryLabel: "Assignment 1",
-    subCategory: "BACKEND/TheoryClass/Assignment/LocalStorage Notes App",
+    categoryLabel: "Assignment 1 · Unit 1",
+    subCategory: "BACKEND/Assignments/LocalStorage Notes App",
     description: "Persistent browser notes using Web Storage API, JSON.stringify, and JSON.parse.",
-    link: TREE_BACKEND + "BACKEND/TheoryClass/Assignment/LocalStorage%20Notes%20App",
+    link: TREE_BACKEND + "BACKEND/Assignments/LocalStorage%20Notes%20App",
     report: "report.html#assignment-1",
-    sourceReport: null,
+    sourceReport: "report-view.html?id=assignment-1",
     tags: ["Web Storage", "localStorage", "JavaScript", "Assignment 1"]
   },
   {
@@ -338,12 +323,12 @@ const EXPERIMENTS_DATA = [
     track: "ASSIGNMENT",
     trackLabel: "Assignment",
     category: "NODE",
-    categoryLabel: "Assignment 2",
-    subCategory: "BACKEND/TheoryClass/Assignment/PostgreSQL JSONB",
+    categoryLabel: "Assignment 2 · Unit 2",
+    subCategory: "BACKEND/Assignments/PostgreSQL JSONB",
     description: "Semi-structured PostgreSQL JSONB queries, containment operators, and GIN indexes.",
-    link: TREE_BACKEND + "BACKEND/TheoryClass/Assignment/PostgreSQL%20JSONB",
+    link: TREE_BACKEND + "BACKEND/Assignments/PostgreSQL%20JSONB",
     report: "report.html#assignment-2",
-    sourceReport: null,
+    sourceReport: "report-view.html?id=assignment-2",
     tags: ["PostgreSQL", "JSONB", "GIN Index", "Assignment 2"]
   },
 

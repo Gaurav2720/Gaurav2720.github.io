@@ -2,7 +2,7 @@
 
 **Gaurav Bhaskar** · SAP ID 590012457 · B.Tech CSE · UPES
 
-A consolidated index of the backend engineering course, separated into **Laboratory Practicals**, **Theory Classes (Units 1–4)**, **Theory Assignments**, and **Project-Based Learning (PBL)** — each numbered independently.
+A consolidated index of the backend engineering course, separated into **Laboratory Practicals**, **Theory Classes (Units 1–5)**, **Assignments**, and **Project-Based Learning (PBL)** — each numbered independently with full reports.
 
 | | |
 |---|---|
@@ -10,11 +10,11 @@ A consolidated index of the backend engineering course, separated into **Laborat
 | **Portfolio** | [gaurav2720.github.io](https://gaurav2720.github.io/) |
 | **Backend repository** | [Backend-Main-JS-Python-](https://github.com/Gaurav2720/Backend-Main-JS-Python-) |
 | **PBL repository** | [PBl_activity_590012457](https://github.com/Gaurav2720/PBl_activity_590012457) |
-| **Breakdown** | 9 Lab Practicals & Viva · 10 Theory Classes · 2 Assignments · 1 PBL Activity |
+| **Breakdown** | 8 Lab Practicals & Viva · 10 Theory Classes · 2 Assignments · 1 PBL Activity |
 
 ---
 
-## Track 01 · Laboratory Practicals & Viva (01–09)
+## Track 01 · Laboratory Practicals & Viva (01–08)
 
 | # | Experiment | Lab | Folder |
 |---|---|---|---|
@@ -25,34 +25,33 @@ A consolidated index of the backend engineering course, separated into **Laborat
 | 05 | Cookies & Express Sessions | Lab 12B | [`BACKEND/lab/Lab12/LAB12b`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/Lab12/LAB12b) |
 | 06 | MongoDB & Mongoose CRUD | Lab 13 | [`BACKEND/lab/Lab13/mongoose-demo`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/Lab13/mongoose-demo) |
 | 07 | Django Todo Application & SQLite | Lab 15 | [`BACKEND/lab/LAB15`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/LAB15) |
-| 08 | Authentication Flow & Todo Service | Lab Assignment | [`BACKEND/lab/Assignment/loginpage`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/lab/Assignment/loginpage) |
-| 09 | Note-Taking & Viva Examination Portal | Midsem Viva | [`BACKEND/Note-taking-Test-viva`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/Note-taking-Test-viva) |
+| 08 | Note-Taking & Viva Examination Portal | Midsem Viva | [`BACKEND/Note-taking-Test-viva`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/Note-taking-Test-viva) |
 
 ---
 
 ## Track 02 · Theory Classes — CSFS3008P (01–10)
 
-| # | Topic | Unit | Folder |
+| # | Topic | Unit | Report |
 |---|---|---|---|
-| 01 | Express Server & Dynamic EJS Binding | Unit 1 · Class 1 | [`BACKEND/TheoryClass/Unit1/Class1`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit1/Class1) |
-| 02 | HTTP DevTools & Postman API Testing | Unit 1 · Class 2 | [`BACKEND/TheoryClass/Unit1/Class2`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit1/Class2) |
-| 03 | HTTP Cookie Lifecycle & Session Management | Unit 1 · Class 5 | [`BACKEND/TheoryClass/Unit1/class5`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit1/class5) |
-| 04 | SQLAlchemy 2.x ORM & Declarative Relationships | Unit 2 · ORM | [`BACKEND/TheoryClass/Unit2/ORM`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/ORM) |
-| 05 | FastAPI Initialization & ASGI Lifecycle | Unit 2 · Class 3 | [`BACKEND/TheoryClass/Unit2/class3`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/class3) |
-| 06 | FastAPI REST CRUD with Pydantic | Unit 2 · Class 4 | [`BACKEND/TheoryClass/Unit2/class4`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/class4) |
-| 07 | Relational Data Modeling & Dual-Runtime Scripts | Unit 2 · Class 15 | [`BACKEND/TheoryClass/Unit2/Class15`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit2/Class15) |
-| 08 | Django Task Manager API, Middleware & Caching | Unit 3 · Django | [`BACKEND/TheoryClass/Unit3/dJango`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit3/dJango) |
-| 09 | Multi-Stage FastAPI Docker & CI/CD Specification | Unit 4 · Docker | [`BACKEND/TheoryClass/Unit4/class_docker`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit4/class_docker) |
-| 10 | Event-Driven Attendance System with Apache Kafka | Unit 5 · Kafka | [`BACKEND/TheoryClass/Unit5/KAFKA`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Unit5/KAFKA) |
+| 01 | Express Server & Dynamic EJS Binding | Unit 1 · Class 1 | [`BACKEND/TheoryClass/Unit1/Class1/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/TheoryClass/Unit1/Class1/report.md) |
+| 02 | HTTP DevTools & Postman API Testing | Unit 1 · Class 2 | [`BACKEND/TheoryClass/Unit1/Class2/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/TheoryClass/Unit1/Class2/report.md) |
+| 03 | HTTP Cookie Lifecycle & Session Management | Unit 1 · Class 5 | [`BACKEND/TheoryClass/Unit1/class5/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/TheoryClass/Unit1/class5/report.md) |
+| 04 | SQLAlchemy 2.x ORM & Declarative Relationships | Unit 2 · ORM | [`BACKEND/TheoryClass/Unit2/ORM/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/TheoryClass/Unit2/ORM/report.md) |
+| 05 | FastAPI Initialization & ASGI Lifecycle | Unit 2 · Class 3 | [`BACKEND/TheoryClass/Unit2/class3/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/TheoryClass/Unit2/class3/report.md) |
+| 06 | FastAPI REST CRUD with Pydantic | Unit 2 · Class 4 | [`BACKEND/TheoryClass/Unit2/class4/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/TheoryClass/Unit2/class4/report.md) |
+| 07 | Relational Data Modeling & Dual-Runtime Scripts | Unit 2 · Class 15 | [`BACKEND/TheoryClass/Unit2/Class15/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/TheoryClass/Unit2/Class15/report.md) |
+| 08 | Django Task Manager API, Middleware & Caching | Unit 3 · Django | [`BACKEND/TheoryClass/Unit3/dJango/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/TheoryClass/Unit3/dJango/report.md) |
+| 09 | Multi-Stage FastAPI Docker & CI/CD Specification | Unit 4 · Docker | [`BACKEND/TheoryClass/Unit4/class_docker/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/TheoryClass/Unit4/class_docker/report.md) |
+| 10 | Event-Driven Attendance System with Apache Kafka | Unit 5 · Kafka | [`BACKEND/TheoryClass/Unit5/KAFKA/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/TheoryClass/Unit5/KAFKA/report.md) |
 
 ---
 
-## Track 03 · Theory Assignments (01–02)
+## Track 03 · Assignments (01–02)
 
-| # | Assignment | Unit | Folder |
+| # | Assignment | Unit | Report |
 |---|---|---|---|
-| 01 | LocalStorage Notes App | Unit 1 · Assignment 1 | [`BACKEND/TheoryClass/Assignment/LocalStorage Notes App`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Assignment/LocalStorage%20Notes%20App) |
-| 02 | PostgreSQL JSONB & GIN Indexing Explorer | Unit 2 · Assignment 2 | [`BACKEND/TheoryClass/Assignment/PostgreSQL JSONB`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/tree/master/BACKEND/TheoryClass/Assignment/PostgreSQL%20JSONB) |
+| 01 | LocalStorage Notes App | Assignment 1 · Unit 1 | [`BACKEND/Assignments/LocalStorage Notes App/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/Assignments/LocalStorage%20Notes%20App/report.md) |
+| 02 | PostgreSQL JSONB & GIN Indexing Explorer | Assignment 2 · Unit 2 | [`BACKEND/Assignments/PostgreSQL JSONB/report.md`](https://github.com/Gaurav2720/Backend-Main-JS-Python-/blob/master/BACKEND/Assignments/PostgreSQL%20JSONB/report.md) |
 
 ---
 

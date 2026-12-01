@@ -170,9 +170,18 @@
     "lab-6": "reports/lab-6.md",
     "lab-7": "reports/lab-7.md",
     "lab-8": "reports/lab-8.md",
-    "lab-9": "reports/lab-9.md",
-    "theory-7": "reports/theory-8.md",
+    "theory-1": "reports/theory-1.md",
+    "theory-2": "reports/theory-2.md",
+    "theory-3": "reports/theory-3.md",
+    "theory-4": "reports/theory-4.md",
+    "theory-5": "reports/theory-5.md",
+    "theory-6": "reports/theory-6.md",
+    "theory-7": "reports/theory-7.md",
+    "theory-8": "reports/theory-8.md",
+    "theory-9": "reports/theory-9.md",
     "theory-10": "reports/theory-10.md",
+    "assignment-1": "reports/assignment-1.md",
+    "assignment-2": "reports/assignment-2.md",
     "pbl-1": "reports/pbl-1.md"
   };
 
